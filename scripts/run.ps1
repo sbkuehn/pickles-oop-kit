@@ -10,5 +10,5 @@
 #>
 $ErrorActionPreference = 'Stop'
 $repoRoot = Split-Path -Parent $PSScriptRoot
-dotnet run --project (Join-Path $repoRoot 'src/PicklesLab') -- @args
+dotnet run --project (Join-Path $repoRoot 'app') -- @args
 exit $LASTEXITCODE

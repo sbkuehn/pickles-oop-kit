@@ -7,7 +7,7 @@
 
 ## Before you start
 
-Finish [Lab 09](lab-09-encapsulation.md). Your terminal should be in `workspace/PicklesLab`.
+Finish [Lab 09](lab-09-encapsulation.md). Your terminal should be in `workspace`.
 
 ## Steps
 
@@ -163,5 +163,5 @@ A custom VM image built on top of a base image. You didn't reinvent the OS. You 
 Yes. Anything public on `Animal` shows up on every `Dog` automatically. That's the whole point of inheritance.
 </details>
 
-**Stuck?** Compare with [`solutions/lab-10`](solutions/lab-10/).
+**Stuck?** Compare with [`solutions/lab-10`](../solutions/lab-10/).
 **Next:** [Lab 11: Polymorphism](lab-11-polymorphism.md)

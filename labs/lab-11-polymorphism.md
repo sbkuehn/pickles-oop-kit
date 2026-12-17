@@ -7,7 +7,7 @@
 
 ## Before you start
 
-Finish [Lab 10](lab-10-inheritance.md). Your terminal should be in `workspace/PicklesLab`.
+Finish [Lab 10](lab-10-inheritance.md). Your terminal should be in `workspace`.
 
 ## Steps
 
@@ -220,5 +220,5 @@ Different resource types responding to the same API call in their own particular
 Not one character. The loop only knows about `Animal`, and the parrot answers `Speak()` its own way. That's why polymorphism scales so nicely.
 </details>
 
-**Stuck?** Compare with [`solutions/lab-11`](solutions/lab-11/).
+**Stuck?** Compare with [`solutions/lab-11`](../solutions/lab-11/).
 **Next:** [Lab 12: Interfaces](lab-12-interfaces.md)

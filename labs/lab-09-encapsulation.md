@@ -7,7 +7,7 @@
 
 ## Before you start
 
-Finish [Lab 08](lab-08-constructors.md). Your terminal should be in `workspace/PicklesLab`.
+Finish [Lab 08](lab-08-constructors.md). Your terminal should be in `workspace`.
 
 ## Steps
 
@@ -150,5 +150,5 @@ Azure hides the control plane. You can't SSH into the control plane of AKS and s
 Every door into `energy` uses `Math.Max(0, ...)` or `Math.Min(10, ...)` to keep the value in range, and there's no other way in. Encapsulation is what makes that promise enforceable.
 </details>
 
-**Stuck?** Compare with [`solutions/lab-09`](solutions/lab-09/).
+**Stuck?** Compare with [`solutions/lab-09`](../solutions/lab-09/).
 **Next:** [Lab 10: Inheritance](lab-10-inheritance.md)

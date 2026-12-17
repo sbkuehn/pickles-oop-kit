@@ -38,7 +38,7 @@ public static class Tour
 
         Step(4, "Classes (blueprints, not buildings)", pause, () =>
         {
-            Console.WriteLine("The Dog class lives in src/PicklesLab/Animals/Dog.cs.");
+            Console.WriteLine("The Dog class lives in app/Dog.cs.");
             Console.WriteLine("The class describes data (Name, Age, IsHungry) and behavior (Bark, Walk, Feed).");
             Console.WriteLine("On its own, the class never barks. Only objects bark.");
         });

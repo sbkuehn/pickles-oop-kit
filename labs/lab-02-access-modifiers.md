@@ -7,7 +7,7 @@
 
 ## Before you start
 
-Finish [Lab 01](lab-01-types.md). Your terminal should be in `workspace/PicklesLab`.
+Finish [Lab 01](lab-01-types.md). Your terminal should be in `workspace`.
 
 ## Steps
 
@@ -84,5 +84,5 @@ This is RBAC for code. `public` is the all access pass, and `private` is a role 
 `CountTreats()` lives inside the `Dog` class, and `private` means "only code inside this class." The method is the public front door to a private room.
 </details>
 
-**Stuck?** Compare with [`solutions/lab-02`](solutions/lab-02/).
+**Stuck?** Compare with [`solutions/lab-02`](../solutions/lab-02/).
 **Next:** [Lab 03: Return Types and void](lab-03-return-types.md)

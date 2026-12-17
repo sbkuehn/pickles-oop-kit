@@ -7,7 +7,7 @@
 
 ## Before you start
 
-Finish [Lab 11](lab-11-polymorphism.md). Your terminal should be in `workspace/PicklesLab`.
+Finish [Lab 11](lab-11-polymorphism.md). Your terminal should be in `workspace`.
 
 ## Steps
 
@@ -174,5 +174,5 @@ A required schema. If you claim the schema, you deliver the required fields, or 
 Absolutely. Change the class line to `public class Cat : Animal, IPet` and add a `Play()` method. The compiler will hold the cat to the same contract.
 </details>
 
-**Stuck?** Compare with [`solutions/lab-12`](solutions/lab-12/).
+**Stuck?** Compare with [`solutions/lab-12`](../solutions/lab-12/).
 **Next:** [Lab 13: Abstraction](lab-13-abstraction.md)

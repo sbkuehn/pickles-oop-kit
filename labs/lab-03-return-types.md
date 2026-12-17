@@ -7,7 +7,7 @@
 
 ## Before you start
 
-Finish [Lab 02](lab-02-access-modifiers.md). Your terminal should be in `workspace/PicklesLab`.
+Finish [Lab 02](lab-02-access-modifiers.md). Your terminal should be in `workspace`.
 
 ## Steps
 
@@ -94,5 +94,5 @@ Every method makes a promise in front of its name. `int GetAge()` promises to ha
 No. You want a number back, so the method should return an `int`, like `int TreatsEatenToday()`.
 </details>
 
-**Stuck?** Compare with [`solutions/lab-03`](solutions/lab-03/).
+**Stuck?** Compare with [`solutions/lab-03`](../solutions/lab-03/).
 **Next:** [Lab 04: Classes](lab-04-classes.md)

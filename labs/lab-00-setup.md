@@ -21,8 +21,8 @@ Every lab after this one builds on the same little project, so this is the only 
 3. From the root of this repo, create your workspace project. The `workspace/` folder is ignored by git, so you can make a mess in there with zero consequences.
 
    ```bash
-   dotnet new console -n PicklesLab -o workspace/PicklesLab
-   cd workspace/PicklesLab
+   dotnet new console -n PicklesLab -o workspace
+   cd workspace
    ```
 
 4. Run the program .NET just generated for you:
@@ -52,7 +52,7 @@ This is the "deploy a hello world web app before you touch the real one" move. Y
 <details>
 <summary>Which folder should your terminal be in for every lab?</summary>
 
-`workspace/PicklesLab`, the folder that holds `PicklesLab.csproj`. If `dotnet run` ever complains about a missing project, check your current folder first.
+`workspace`, the folder that holds `PicklesLab.csproj`. If `dotnet run` ever complains about a missing project, check your current folder first.
 </details>
 
 **Next:** [Lab 01: Types](lab-01-types.md)
