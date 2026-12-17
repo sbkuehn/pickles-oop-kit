@@ -7,7 +7,7 @@
 
 ## Before you start
 
-Finish [Lab 04](lab-04-classes.md). Your terminal should be in `workspace/PicklesLab`.
+Finish [Lab 04](lab-04-classes.md). Your terminal should be in `workspace`.
 
 ## Steps
 
@@ -16,13 +16,13 @@ Finish [Lab 04](lab-04-classes.md). Your terminal should be in `workspace/Pickle
    macOS or Linux:
 
    ```bash
-   cp -r ../../labs/assets/Art .
+   cp ../art/*.cs .
    ```
 
    Windows PowerShell:
 
    ```powershell
-   Copy-Item -Recurse ../../labs/assets/Art .
+   Copy-Item ../art/*.cs .
    ```
 
 2. Leave `Dog.cs` exactly as Lab 04 left the file. Replace `Program.cs` with the code below:
@@ -122,5 +122,5 @@ The class is the VM image. The object is the actual VM you now have to pay for. 
 Nothing. Separate objects, separate data. Pickles stays Pickles.
 </details>
 
-**Stuck?** Compare with [`solutions/lab-05`](solutions/lab-05/).
+**Stuck?** Compare with [`solutions/lab-05`](../solutions/lab-05/).
 **Next:** [Lab 06: Methods](lab-06-methods.md)

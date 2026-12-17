@@ -7,7 +7,7 @@
 
 ## Before you start
 
-Finish [Lab 07](lab-07-properties.md). Your terminal should be in `workspace/PicklesLab`.
+Finish [Lab 07](lab-07-properties.md). Your terminal should be in `workspace`.
 
 ## Steps
 
@@ -168,5 +168,5 @@ Required parameters in Bicep or input variables in Terraform. You don't get to d
 One place, set once, true for every dog. Defaults in the constructor mean nobody can forget them.
 </details>
 
-**Stuck?** Compare with [`solutions/lab-08`](solutions/lab-08/).
+**Stuck?** Compare with [`solutions/lab-08`](../solutions/lab-08/).
 **Next:** [Lab 09: Encapsulation](lab-09-encapsulation.md)

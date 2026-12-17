@@ -7,7 +7,7 @@
 
 ## Before you start
 
-Finish [Lab 12](lab-12-interfaces.md). Your terminal should be in `workspace/PicklesLab`.
+Finish [Lab 12](lab-12-interfaces.md). Your terminal should be in `workspace`.
 
 ## Steps
 
@@ -106,5 +106,5 @@ Azure App Service. App Service hides the servers, the patching, the scaling and 
 An interface is a pure contract: a list of what you must do, no finished behavior. An abstract class can mix unfinished pieces (like `Speak()`) with finished, shared behavior (like `Nap()`). And a class can sign many interfaces but inherit from only one class.
 </details>
 
-**Stuck?** Compare with [`solutions/lab-13`](solutions/lab-13/).
+**Stuck?** Compare with [`solutions/lab-13`](../solutions/lab-13/).
 **Next:** [Lab 14: Wrap-Up](lab-14-wrap-up.md)

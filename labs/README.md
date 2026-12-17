@@ -4,7 +4,7 @@ Fifteen short labs that take you from "never written code" to "wrote every core 
 
 ## How the labs work
 
-You build one project, `workspace/PicklesLab`, and every lab adds to the same project. Each lab has the same shape:
+You build one project, `workspace`, and every lab adds to the same project. Each lab has the same shape:
 
 - **Objective:** what you'll be able to do by the end
 - **Steps:** exactly what to type, with full files so nothing gets lost in translation
@@ -38,8 +38,8 @@ Most labs take 10 to 15 minutes. Do one a day or binge all of them with snacks. 
 
 ## If you get stuck
 
-Every lab has a matching folder in [`solutions/`](solutions/) with the files exactly as they should look at the end of that lab. Compare yours side by side, or copy them in and keep going. No shame. Reading working code is how all of us learned.
+Every lab has a matching folder in [`solutions/`](../solutions/) with the files exactly as they should look at the end of that lab. Compare yours side by side, or copy them in and keep going. No shame. Reading working code is how all of us learned.
 
 ## Starting over
 
-Your work lives in `workspace/PicklesLab`, which git ignores. To start fresh, delete that folder and run Lab 00 step 3 again.
+Your work lives in `workspace`, which git ignores. To start fresh, delete that folder and run Lab 00 step 3 again.

@@ -7,7 +7,7 @@
 
 ## Before you start
 
-Finish [Lab 06](lab-06-methods.md). Your terminal should be in `workspace/PicklesLab`.
+Finish [Lab 06](lab-06-methods.md). Your terminal should be in `workspace`.
 
 ## Steps
 
@@ -141,5 +141,5 @@ This is the Azure portal refusing to let you name a resource something that will
 The bouncer refuses the name, because the rule allows 1 to 30 characters. Change `30` in `Dog.cs` if Pickles has a very long registered show name.
 </details>
 
-**Stuck?** Compare with [`solutions/lab-07`](solutions/lab-07/).
+**Stuck?** Compare with [`solutions/lab-07`](../solutions/lab-07/).
 **Next:** [Lab 08: Constructors](lab-08-constructors.md)

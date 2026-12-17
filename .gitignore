@@ -1,0 +1,19 @@
+# Your lab workspace (Lab 00 creates this)
+workspace/
+
+# .NET build output
+bin/
+obj/
+
+# IDE and OS clutter
+.vs/
+.vscode/
+.idea/
+*.user
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/

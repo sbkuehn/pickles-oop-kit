@@ -7,7 +7,7 @@
 
 ## Before you start
 
-Finish [Lab 05](lab-05-objects.md). Your terminal should be in `workspace/PicklesLab`, with the `Art` folder copied in.
+Finish [Lab 05](lab-05-objects.md). Your terminal should be in `workspace`, with the two drawing helpers copied in.
 
 ## Steps
 
@@ -170,5 +170,5 @@ You used all three flavors of [methods](https://learn.microsoft.com/en-us/dotnet
 `public void GiveTreats(int count)`. Input goes in the parentheses, and `void` says nothing comes back.
 </details>
 
-**Stuck?** Compare with [`solutions/lab-06`](solutions/lab-06/).
+**Stuck?** Compare with [`solutions/lab-06`](../solutions/lab-06/).
 **Next:** [Lab 07: Properties](lab-07-properties.md)

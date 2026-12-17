@@ -7,7 +7,7 @@
 
 ## Before you start
 
-Finish [Lab 00](lab-00-setup.md). Your terminal should be in `workspace/PicklesLab`.
+Finish [Lab 00](lab-00-setup.md). Your terminal should be in `workspace`.
 
 ## Steps
 
@@ -81,5 +81,5 @@ Getting yelled at during the build is a gift, by the way. An error at build time
 The build works. A whole number fits fine in a decimal box (C# quietly widens 11 into 11.0). The reverse, shoving a decimal into an `int`, gets refused.
 </details>
 
-**Stuck?** Compare with [`solutions/lab-01`](solutions/lab-01/).
+**Stuck?** Compare with [`solutions/lab-01`](../solutions/lab-01/).
 **Next:** [Lab 02: Access Modifiers](lab-02-access-modifiers.md)

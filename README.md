@@ -38,7 +38,22 @@ Pickles isn't just a picture, by the way. Her face is drawn from her own object 
 
 Start here: **[labs/README.md](labs/README.md)**
 
-**2. Run the finished app.** Already comfortable, or want to see where the labs end up? The completed version lives in `src/PicklesLab`, with a guided tour of all 13 concepts. Keep reading for that path.
+**2. Run the finished app.** Already comfortable, or want to see where the labs end up? The completed version lives in the `app` folder, with a guided tour of all 13 concepts. Keep reading for that path.
+
+## What's in the repo
+
+Everything sits at most one folder deep, so nothing hides.
+
+```text
+app/         the finished Pickles app (dotnet run from here)
+art/         the two drawing helpers you copy in during Lab 05
+bonus/       Pickles in PowerShell (Pickles.ps1) and Python (pickles.py)
+broken/      seven programs that fail to compile on purpose
+labs/        the 15 lab guides, start with labs/README.md
+scripts/     run and show-errors helpers for bash and PowerShell
+solutions/   lab-01 through lab-13, each lab's finished files
+workspace/   created by you in Lab 00 (ignored by git)
+```
 
 ## What you need
 
@@ -52,7 +67,7 @@ Works on Windows, macOS and Linux.
 
 ```bash
 git clone https://github.com/sbkuehn/pickles-oop-kit.git
-cd pickles-oop-kit/src/PicklesLab
+cd pickles-oop-kit/app
 dotnet run
 ```
 
@@ -105,19 +120,19 @@ Want to run from the repo root instead? Use the helper scripts:
 
 | Blog post step | Concept | Finished file | Lab |
 |---|---|---|---|
-| 1 | Types | `src/PicklesLab/Tour.cs` (Step 1) | [Lab 01](labs/lab-01-types.md) |
-| 2 | Access modifiers | `src/PicklesLab/Animals/Dog.cs` (`private int energy`) | [Lab 02](labs/lab-02-access-modifiers.md) |
-| 3, 6 | Return types, `void`, methods | `src/PicklesLab/Animals/Dog.cs` | [Lab 03](labs/lab-03-return-types.md), [Lab 06](labs/lab-06-methods.md) |
+| 1 | Types | `app/Tour.cs` (Step 1) | [Lab 01](labs/lab-01-types.md) |
+| 2 | Access modifiers | `app/Dog.cs` (`private int energy`) | [Lab 02](labs/lab-02-access-modifiers.md) |
+| 3, 6 | Return types, `void`, methods | `app/Dog.cs` | [Lab 03](labs/lab-03-return-types.md), [Lab 06](labs/lab-06-methods.md) |
 | 4, 5 | Classes and objects | `Dog.cs`, plus three dogs from one blueprint in `Tour.cs` (Step 5) | [Lab 04](labs/lab-04-classes.md), [Lab 05](labs/lab-05-objects.md) |
-| 7 | Properties with a bouncer | `src/PicklesLab/Animals/Animal.cs` (`Name`) | [Lab 07](labs/lab-07-properties.md) |
-| 8 | Constructors | `src/PicklesLab/Animals/Dog.cs` (`Dog(string name, int age)`) | [Lab 08](labs/lab-08-constructors.md) |
+| 7 | Properties with a bouncer | `app/Animal.cs` (`Name`) | [Lab 07](labs/lab-07-properties.md) |
+| 8 | Constructors | `app/Dog.cs` (`Dog(string name, int age)`) | [Lab 08](labs/lab-08-constructors.md) |
 | 9 | Encapsulation | `Dog.cs` (`energy`, `Eat()`, `Feed()`, `EnergyBar`) | [Lab 09](labs/lab-09-encapsulation.md) |
 | 10 | Inheritance | `Animal.cs` (`Breathe()`), inherited by `Dog` and `Cat` | [Lab 10](labs/lab-10-inheritance.md) |
 | 11 | Polymorphism | `Animal.cs` (`virtual Speak()`), `Dog.cs` and `Cat.cs` (`override`) | [Lab 11](labs/lab-11-polymorphism.md) |
-| 12 | Interfaces | `src/PicklesLab/Animals/Interfaces.cs` (`IPet`, `IGuardDog`) | [Lab 12](labs/lab-12-interfaces.md) |
-| 13 | Abstraction | `src/PicklesLab/Animals/Pet.cs` (`abstract class Pet`, `Puppy`) | [Lab 13](labs/lab-13-abstraction.md) |
+| 12 | Interfaces | `app/Interfaces.cs` (`IPet`, `IGuardDog`) | [Lab 12](labs/lab-12-interfaces.md) |
+| 13 | Abstraction | `app/Pet.cs` (`abstract class Pet`, `Puppy`) | [Lab 13](labs/lab-13-abstraction.md) |
 
-The ASCII art lives in `src/PicklesLab/Art/`. `DogArt.cs` draws Pickles from a `Dog` object and `Bubble.cs` draws the speech bubble.
+The ASCII art lives in `app/DogArt.cs` and `app/Bubble.cs`. `DogArt.cs` draws Pickles from a `Dog` object and `Bubble.cs` draws the speech bubble.
 
 ## Broken on purpose
 
@@ -150,7 +165,7 @@ Each file gets built in a throwaway scratch project, so nothing in the repo chan
 Same dog, same ideas, different accent.
 
 ```powershell
-cd bonus/powershell
+cd bonus
 ./Pickles.ps1                        # hello
 ./Pickles.ps1 -Command feed
 ./Pickles.ps1 -Command zoo
@@ -158,7 +173,7 @@ cd bonus/powershell
 ```
 
 ```bash
-cd bonus/python
+cd bonus
 python3 pickles.py                   # hello
 python3 pickles.py feed
 python3 pickles.py zoo

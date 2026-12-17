@@ -7,10 +7,10 @@ You made it to the end. You built a class, made objects, wrote all three flavors
 
 ## Take the full tour
 
-The finished version of Pickles lives in `src/PicklesLab`. The finished app has every lab's ideas in one place, plus a guided tour. From the repo root:
+The finished version of Pickles lives in the `app` folder. The finished app has every lab's ideas in one place, plus a guided tour. From the repo root:
 
 ```bash
-cd src/PicklesLab
+cd app
 dotnet run -- tour --pause
 ```
 
@@ -38,18 +38,18 @@ From the repo root, run every broken example and compare the real compiler error
 
 ## Read the drawing helpers
 
-Remember the two files from Lab 05 you didn't need to understand yet? Open `Art/DogArt.cs` in your workspace now. You'll recognize a `static` class, methods with input and return values, a `string?` parameter, and an `if` that reads `dog.IsHungry` to pick her face. Not so mysterious anymore, right?
+Remember the two files from Lab 05 you didn't need to understand yet? Open `DogArt.cs` in your workspace now. You'll recognize a `static` class, methods with input and return values, a `string?` parameter, and an `if` that reads `dog.IsHungry` to pick her face. Not so mysterious anymore, right?
 
 ## Pickles speaks PowerShell and Python
 
 Same dog, same ideas, different accent. The `bonus/` folder has Pickles as real classes in both languages, with the same ASCII art.
 
 ```powershell
-./bonus/powershell/Pickles.ps1 -Command zoo
+./bonus/Pickles.ps1 -Command zoo
 ```
 
 ```bash
-python3 bonus/python/pickles.py zoo
+python3 bonus/pickles.py zoo
 ```
 
 ## Challenges

@@ -7,7 +7,7 @@
 
 ## Before you start
 
-Finish [Lab 03](lab-03-return-types.md). Your terminal should be in `workspace/PicklesLab`.
+Finish [Lab 03](lab-03-return-types.md). Your terminal should be in `workspace`.
 
 ## Steps
 
@@ -95,5 +95,5 @@ A class is a Terraform module or a landing zone definition. The module describes
 So you can build as many objects as you need from one definition, all with the same shape and the same behavior. Lab 05 builds three dogs from this one blueprint.
 </details>
 
-**Stuck?** Compare with [`solutions/lab-04`](solutions/lab-04/).
+**Stuck?** Compare with [`solutions/lab-04`](../solutions/lab-04/).
 **Next:** [Lab 05: Objects](lab-05-objects.md)
