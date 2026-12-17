@@ -1,4 +1,4 @@
-# pickles-oop-kit
+# Pickles Object Oriented Programming Kit
 
 **Author:** Shannon Eldridge-Kuehn
 **Date:** December 17, 2026
