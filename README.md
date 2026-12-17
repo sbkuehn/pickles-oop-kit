@@ -59,7 +59,7 @@ workspace/   created by you in Lab 00 (ignored by git)
 
 - The [.NET 10 SDK](https://dotnet.microsoft.com/download) for the main app. Check with `dotnet --version`.
 - Optional: [PowerShell 7+](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell) for the PowerShell bonus and `.ps1` helper scripts.
-- Optional: Python 3.9+ for the Python bonus.
+- Optional: [Python 3.9+](https://www.python.org/downloads/) for the Python bonus.
 
 Works on Windows, macOS and Linux.
 
