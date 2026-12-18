@@ -3,7 +3,7 @@
 **Author:** Shannon Eldridge-Kuehn
 **Date:** December 17, 2026
 
-This is the companion repo for my Cloudy Musings post, **Pickles the Dog Teaches Object Oriented Programming**, over at [shankuehn.io](https://www.shankuehn.io). The post explains classes, objects, methods, `void`, inheritance, polymorphism and the rest using a very hungry dog named Pickles. This repo lets you run every one of those ideas yourself, right in your terminal, and Pickles shows up in ASCII form to help.
+This is the companion repo for my Cloudy Musings post, [**Pickles the Dog Teaches Object Oriented Programming**](https://www.shankuehn.io/post/pickles-the-dog-teaches-object-oriented-programming), over at [shankuehn.io](https://www.shankuehn.io). The post explains classes, objects, methods, `void`, inheritance, polymorphism and the rest using a very hungry dog named Pickles. This repo lets you run every one of those ideas yourself, right in your terminal, and Pickles shows up in ASCII form to help.
 
 You don't need any programming background. If you can open a terminal and type `dotnet run`, you're qualified.
 
