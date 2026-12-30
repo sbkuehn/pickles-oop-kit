@@ -1,6 +1,6 @@
 # Pickles Labs
 
-Fifteen short labs that take you from "never written code" to "wrote every core idea of object oriented programming myself," one concept at a time, with Pickles along for the ride. Each lab matches a step in the Cloudy Musings post **Pickles the Dog Teaches Object Oriented Programming**.
+Fifteen short labs that take you from "never written code" to "wrote every core idea of object oriented programming myself," one concept at a time, with Pickles along for the ride. Each lab matches a step in the Wrong Roads Worth Taking post **Pickles the Dog Teaches Object Oriented Programming**.
 
 ## How the labs work
 
